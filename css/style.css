@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.stat-box h3 {
+    color: #2c3e50;
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+.stat-number {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.category-section {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.category-header {
+    background-color: #f0f0f0;
+    padding: 10px;
+    margin: -15px -15px 15px -15px;
+    border-bottom: 1px solid #ddd;
+    font-size: 1.2em;
+    color: #2c3e50;
+}
+
+.function-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.function-table th {
+    background-color: #f0f0f0;
+    padding: 10px;
+    text-align: left;
+    border-bottom: 2px solid #ddd;
+    font-weight: bold;
+}
+
+.function-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.function-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.sql-code {
+    background-color: #f5f5f5;
+    padding: 8px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    border: 1px solid #ddd;
+}
+
+.sql-code pre {
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.output-btn {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 5px 12px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.output-btn:hover {
+    background-color: #2980b9;
+}
+
+.back-btn {
+    display: inline-block;
+    background-color: #95a5a6;
+    color: white;
+    padding: 5px 15px;
+    text-decoration: none;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+.back-btn:hover {
+    background-color: #7f8c8d;
+}
+
+.function-info {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.function-info h2 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-size: 1.5em;
+}
+
+.sql-query {
+    background-color: #f5f5f5;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-family: 'Courier New', monospace;
+}
+
+.results {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.results h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.results table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.results th {
+    background-color: #f0f0f0;
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.results td {
+    padding: 6px 8px;
+    border: 1px solid #ddd;
+}
+
+.results tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.error {
+    color: #c0392b;
+    background-color: #f2dede;
+    border: 1px solid #e6b3b3;
+    padding: 10px;
+    border-radius: 3px;
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .function-table {
+        font-size: 0.85em;
+    }
+    
+    .function-table td {
+        padding: 8px 5px;
+    }
+}
